@@ -1,3 +1,9 @@
+## [4.0.7](https://github.com/droidsolutions/amqp-ts/compare/v4.0.6...v4.0.7) (2026-12-07)
+
+### Bug Fixes
+
+* **deps:** bump amqplib from 2.4.2 to 2.4.3 ([538adff](https://github.com/droidsolutions/amqp-ts/commit/538adff9f99336e6a2a4f2a99ee9a67d0959dc3c))
+
 ## [4.0.6](https://github.com/droidsolutions/amqp-ts/compare/v4.0.5...v4.0.6) (2026-11-30)
 
 ### Bug Fixes
