@@ -1,3 +1,9 @@
+## [4.0.9](https://github.com/droidsolutions/amqp-ts/compare/v4.0.8...v4.0.9) (2026-12-15)
+
+### Bug Fixes
+
+* **deps:** require amqplib 2.4.4 or newer ([4bf8bdf](https://github.com/droidsolutions/amqp-ts/commit/4bf8bdf4ef260db78d903437ea648a74f8143485))
+
 ## [4.0.8](https://github.com/droidsolutions/amqp-ts/compare/v4.0.7...v4.0.8) (2026-12-15)
 
 ### Bug Fixes
