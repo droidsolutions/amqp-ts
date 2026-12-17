@@ -61,7 +61,7 @@
     "nyc": "18.0.0",
     "pino": "10.4.0",
     "pino-pretty": "13.2.0",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "rimraf": "6.1.5",
     "semantic-release": "26.0.2",
     "tsx": "4.23.16",
